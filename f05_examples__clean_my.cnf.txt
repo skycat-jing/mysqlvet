@@ -1,0 +1,10 @@
+[mysqld]
+bind-address = 127.0.0.1
+local_infile = 0
+secure_file_priv = /var/lib/mysql-files
+have_ssl = 1
+default_authentication_plugin = caching_sha2_password
+symbolic-links = 0
+
+[client]
+port = 3306
